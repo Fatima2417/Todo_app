@@ -31,7 +31,12 @@
 
 *GATE: Must pass before Phase 0 research. Re-check after Phase 1 design.*
 
-[Gates determined based on constitution file]
+- Spec-Driven Development (SDD) compliance: Ensure implementation follows SDD workflow (speckit.specify → speckit.plan → speckit.tasks → implementation)
+- Technology stack verification: Confirm all selected technologies align with phase-specific stack requirements
+- Code quality standards: Verify architecture follows clean architecture principles with separation of concerns
+- Spec-driven workflow: Ensure all code generation includes Task ID and explicit links to speckit.specify and speckit.plan
+- Documentation requirements: Confirm implementation includes proper headers, traceability, and commit message format
+- Testing strategy: Verify implementation includes appropriate unit/integration tests per phase requirements
 
 ## Project Structure
 

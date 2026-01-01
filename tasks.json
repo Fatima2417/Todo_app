@@ -1,0 +1,14 @@
+[
+  {
+    "id": 2,
+    "title": "Master UV",
+    "description": "Become proficient with UV package manager",
+    "completed": false
+  },
+  {
+    "id": 3,
+    "title": "Final test with UV",
+    "description": "Testing the complete UV integration",
+    "completed": false
+  }
+]

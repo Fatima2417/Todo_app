@@ -80,25 +80,30 @@
 <!--
   ACTION REQUIRED: The content in this section represents placeholders.
   Fill them out with the right functional requirements.
+  MUST align with constitution principles: clean architecture, user/task ownership,
+  proper error handling, structured logging, security best practices.
 -->
 
 ### Functional Requirements
 
-- **FR-001**: System MUST [specific capability, e.g., "allow users to create accounts"]
-- **FR-002**: System MUST [specific capability, e.g., "validate email addresses"]  
-- **FR-003**: Users MUST be able to [key interaction, e.g., "reset their password"]
-- **FR-004**: System MUST [data requirement, e.g., "persist user preferences"]
-- **FR-005**: System MUST [behavior, e.g., "log all security events"]
+- **FR-001**: System MUST follow Spec-Driven Development (SDD) workflow (speckit.specify → speckit.plan → speckit.tasks → implementation)
+- **FR-002**: System MUST implement clean architecture with clear separation of concerns (domain, application, infrastructure layers)
+- **FR-003**: System MUST ensure user/task ownership & data isolation (JWT → user_id filtering on every operation)
+- **FR-004**: System MUST provide graceful error handling with user-friendly messages and proper status codes
+- **FR-005**: System MUST implement structured logging (JSON format preferred)
+- **FR-006**: System MUST NOT hard-code secrets; use environment variables/Dapr secrets/Kubernetes secrets instead
+- **FR-007**: System MUST prefer O(1) lookups and avoid N+1 query problems
+- **FR-008**: System MUST be stateless where possible (mandatory from Phase III onward)
 
 *Example of marking unclear requirements:*
 
-- **FR-006**: System MUST authenticate users via [NEEDS CLARIFICATION: auth method not specified - email/password, SSO, OAuth?]
-- **FR-007**: System MUST retain user data for [NEEDS CLARIFICATION: retention period not specified]
+- **FR-009**: System MUST use [NEEDS CLARIFICATION: specific technology from constitution-approved stack]
+- **FR-010**: System MUST retain user data for [NEEDS CLARIFICATION: retention period not specified]
 
 ### Key Entities *(include if feature involves data)*
 
-- **[Entity 1]**: [What it represents, key attributes without implementation]
-- **[Entity 2]**: [What it represents, relationships to other entities]
+- **[Entity 1]**: [What it represents, key attributes without implementation, with user_id for data isolation]
+- **[Entity 2]**: [What it represents, relationships to other entities, with proper security/ownership constraints]
 
 ## Success Criteria *(mandatory)*
 

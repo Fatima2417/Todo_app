@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git fetch --all --prune)",
+      "Bash(python main.py list)",
+      "Bash(uv --version)"
+    ]
+  }
+}
